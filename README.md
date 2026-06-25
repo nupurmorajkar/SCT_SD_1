@@ -52,5 +52,4 @@ python task1.py
 
 ---
 
-## 📂 Naming Convention (Skillcraft Technology)
-* **Repository Name**: `SCT_SD_1` (Software Development - Task 1)
+
